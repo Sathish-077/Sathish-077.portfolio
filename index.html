@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sathish Manikandan M – Software Development Intern</title>
+<meta name="description" content="Portfolio of Sathish Manikandan M, a computer science student and full-stack web development intern in Chennai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#E9EEEA; --ink:#10231C; --muted:#4A5F56; --line:#C5D0C9;
+  --accent:#E8A317; --accent-ink:#10231C; --card:#F6F8F6;
+  --display:'Bricolage Grotesque',Georgia,serif;
+  --body:'DM Sans',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0F1C17; --ink:#E6EEE9; --muted:#9DB0A6; --line:#26382F; --card:#15271F;}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.65;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+header.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-family:var(--display);font-weight:800;text-decoration:none;font-size:1.1rem}
+nav a{margin-left:20px;text-decoration:none;font-size:.95rem;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+#kolam{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;padding-top:110px;padding-bottom:120px;pointer-events:none}
+.hero a{pointer-events:auto}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(2.8rem,9vw,6.2rem);line-height:.98;letter-spacing:-.03em;max-width:11ch}
+.hero p.role{margin-top:22px;font-size:1.2rem;max-width:34ch}
+.hero p.loc{color:var(--muted);margin-top:6px}
+.btns{margin-top:34px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--ink)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+.btn{transition:transform .15s}
+section{padding:84px 0;border-bottom:1px solid var(--line)}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(1.8rem,4vw,2.5rem);letter-spacing:-.02em;margin-bottom:34px}
+.about{max-width:62ch;font-size:1.12rem}
+.stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:34px}
+.stats div strong{display:block;font-family:var(--display);font-size:2rem;line-height:1.1}
+.stats div span{color:var(--muted);font-size:.95rem}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:30px;margin-bottom:22px}
+.proj h3{font-family:var(--display);font-size:1.5rem;margin-bottom:4px}
+.proj .tech{color:var(--muted);font-size:.95rem;margin-bottom:14px}
+.proj ul{padding-left:20px;max-width:64ch}
+.proj li{margin-bottom:6px}
+.proj .links{margin-top:18px;display:flex;gap:18px;flex-wrap:wrap}
+.proj .links a{font-weight:700;text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:4px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}
+.cols h3{font-family:var(--display);font-size:1.15rem;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.chips li{border:1px solid var(--ink);border-radius:999px;padding:4px 14px;font-size:.95rem}
+.plain{list-style:none;padding:0}
+.plain li{padding:8px 0;border-bottom:1px solid var(--line)}
+.plain li small{display:block;color:var(--muted)}
+.edu p{margin-bottom:18px}
+.edu strong{display:block}
+.edu span{color:var(--muted)}
+footer{padding:60px 0 80px}
+.contact a{display:block;font-family:var(--display);font-size:clamp(1.2rem,3.2vw,1.9rem);font-weight:700;text-decoration:none;padding:6px 0;width:fit-content;border-bottom:3px solid transparent}
+.contact a:hover{border-bottom-color:var(--accent)}
+.contact .row{display:flex;gap:22px;flex-wrap:wrap;margin-top:22px}
+.contact .row a{font-size:1rem;font-family:var(--body);border-bottom:2px solid var(--accent)}
+@media (max-width:600px){nav a{margin-left:12px;font-size:.88rem}.hero .wrap{padding-top:70px;padding-bottom:80px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top">Sathish M</a>
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero">
+  <canvas id="kolam" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h1>Sathish Manikandan M</h1>
+    <p class="role">Software development intern building full-stack web apps with Django and JavaScript.</p>
+    <p class="loc">Chennai, Tamil Nadu</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</div>
+
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <p class="about">I'm a B.E. Computer Science and Engineering student who enjoys solving problems and turning them into working software. I build with C, Java and Python, and I've shipped two full-stack projects to the web during my internships at CodeAlpha and Thiranex.</p>
+  <div class="stats">
+    <div><strong>200+</strong><span>LeetCode problems solved</span></div>
+    <div><strong>8.71</strong><span>CGPA at Easwari Engineering College</span></div>
+    <div><strong>2</strong><span>Internships in web development</span></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <article class="proj">
+    <h3>VelvetCart</h3>
+    <p class="tech">Django, PostgreSQL, Cloudinary, Render</p>
+    <ul>
+      <li>Full-stack e-commerce app with product listings, cart, order management, user authentication and an admin panel.</li>
+      <li>Deployed on Render with PostgreSQL, Cloudinary for media storage, WhiteNoise for static files and Gunicorn.</li>
+    </ul>
+    <div class="links">
+      <a href="https://velvetcart-ecommerce.onrender.com" target="_blank" rel="noopener">Open live site</a>
+      <a href="https://github.com/Sathish-077/CodeAlpha_E-ComVelvetCart" target="_blank" rel="noopener">View code on GitHub</a>
+    </div>
+  </article>
+  <article class="proj">
+    <h3>SocialMini</h3>
+    <p class="tech">Django, JavaScript, PostgreSQL, PWA</p>
+    <ul>
+      <li>Mini social media platform with image uploads and Stories/Status.</li>
+      <li>Installable as a Progressive Web App and deployed on Render with PostgreSQL.</li>
+    </ul>
+    <div class="links">
+      <a href="https://github.com/Sathish-077/CodeAlpha_Socialmini" target="_blank" rel="noopener">View code on GitHub</a>
+    </div>
+  </article>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills and learning</h2>
+  <div class="cols">
+    <div>
+      <h3>Skills</h3>
+      <ul class="chips"><li>C</li><li>Java</li><li>Python</li><li>Data Structures</li><li>Problem solving</li><li>Django</li><li>JavaScript</li><li>PostgreSQL</li></ul>
+    </div>
+    <div>
+      <h3>Internships</h3>
+      <ul class="plain">
+        <li>Thiranex<small>Web Development</small></li>
+        <li>CodeAlpha<small>Virtual internship, Full Stack Development</small></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Courses and certifications</h3>
+      <ul class="plain">
+        <li>The Joy of Computing Using Python<small>NPTEL</small></li>
+        <li>Enhancing Soft Skills and Personality<small>NPTEL</small></li>
+        <li>Network Defense, Endpoint Security<small>Cisco</small></li>
+        <li>Introduction to Modern AI, Security and Connectivity Support, HTML Essentials<small>Cisco</small></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="cols edu">
+    <div>
+      <p><strong>B.E. Computer Science and Engineering</strong>Easwari Engineering College, Chennai<br><span>CGPA 8.71, expected graduation 2029</span></p>
+      <p><strong>Higher Secondary Certificate (Class XII)</strong>Manuelmony Matriculation Higher Secondary School, Chennai<br><span>95.83%</span></p>
+    </div>
+    <div>
+      <p><strong>Hackathon</strong>Fusion Edge '26</p>
+      <p><strong>Languages</strong>Tamil, English</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap contact">
+  <h2>Contact</h2>
+  <a href="mailto:sathishmanikandan077@gmail.com">sathishmanikandan077@gmail.com</a>
+  <div class="row">
+    <a href="https://github.com/Sathish-077" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://linkedin.com/in/sathish-manikandan-m-b1ab09381" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://leetcode.com/u/Sathish077/" target="_blank" rel="noopener">LeetCode</a>
+  </div>
+</div></footer>
+
+<script>
+// Kolam-style dot grid: dots near the cursor grow and turn marigold.
+(function(){
+  var c=document.getElementById('kolam'),ctx=c.getContext('2d');
+  var gap=34,mx=-999,my=-999,dots=[],dpr=window.devicePixelRatio||1;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function css(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+  function size(){
+    var r=c.getBoundingClientRect();
+    c.width=r.width*dpr;c.height=r.height*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    dots=[];
+    for(var y=gap/2;y<r.height;y+=gap)for(var x=gap/2;x<r.width;x+=gap)dots.push([x,y]);
+    draw();
+  }
+  function draw(){
+    var r=c.getBoundingClientRect();ctx.clearRect(0,0,r.width,r.height);
+    var base=css('--line'),acc=css('--accent');
+    for(var i=0;i<dots.length;i++){
+      var d=dots[i],dx=d[0]-mx,dy=d[1]-my,dist=Math.sqrt(dx*dx+dy*dy);
+      var near=Math.max(0,1-dist/150);
+      ctx.beginPath();ctx.arc(d[0],d[1],2+near*5,0,6.2832);
+      ctx.fillStyle=near>0.05?acc:base;ctx.globalAlpha=near>0.05?0.4+near*0.6:1;ctx.fill();
+    }
+    ctx.globalAlpha=1;
+  }
+  if(!reduce){
+    window.addEventListener('mousemove',function(e){
+      var r=c.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;requestAnimationFrame(draw);
+    });
+  }
+  window.addEventListener('resize',size);size();
+})();
+</script>
+</body>
+</html>
